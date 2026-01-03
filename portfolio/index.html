@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+<nav>
+        <h2 class="logo">MyPortfolio</h2>
+        <button id="darkModeToggle">
+    <i class="fa-solid fa-moon"></i>
+</button>
+
+    <ul>
+        <li><a href="#home"><i class="fa-solid fa-house"></i> Home</a></li>
+        <li><a href="#about"><i class="fa-solid fa-user"></i> About</a></li>
+        <li><a href="#education"><i class="fa-solid fa-graduation-cap"></i> Education</a></li>
+        <li><a href="#projects"><i class="fa-solid fa-folder-open"></i> Projects</a></li>
+        <li><a href="#skills"><i class="fa-solid fa-code"></i> Skills</a></li>
+        <li><a href="#contact"><i class="fa-solid fa-envelope"></i> Contact</a></li>
+    </ul>
+</nav>
+    <!-- Home Section -->
+    <section id="home" class="section home">
+        <h1>Hello, I am <span>Syed Mohd Ahmed</span></h1>
+        <p>Electronics & Telecommunication Student | Beginner Web Developer</p>
+        <button onclick="showMessage()">Click Me</button>
+        <a href="resume.pdf" class="resume-btn" download>
+    <i class="fa-solid fa-download"></i> Download Resume
+</a>
+    </section>
+
+ <section class="section">
+    <div class="card-container">
+
+        <!-- About Card -->
+        <div class="info-card" id="about">
+            <h2>About Me</h2>
+            <ul>
+                <li>Electronics & Telecommunication student.</li>
+                <li>Learning web development and programming.</li>
+                <li>Interested in electronics and embedded systems.</li>
+                <li>Focused on internships and placements.</li>
+            </ul>
+        </div>
+
+        <!-- Education Card -->
+        <div class="info-card" id="education">
+            <h2>Education</h2>
+            <h4>Diploma – E&TC</h4>
+            <p>Completed diploma with focus on electronics and communication.</p>
+
+            <h4>Degree – Pursuing</h4>
+            <p>Currently pursuing degree in information technology engineering.</p>
+        </div>
+
+        <!-- Projects Card -->
+        <div class="info-card" id="projects">
+    <h2><i class="fa-solid fa-folder-open"></i> Projects</h2>
+
+    <h4>Personal Portfolio Website</h4>
+    <p>HTML, CSS, JavaScript</p>
+    <a href="https://github.com/Ahmedsaudagar/personal-portfolio" target="_blank">
+        <i class="fa-brands fa-github"></i> View on GitHub
+    </a>
+
+    <p><em>More projects coming soon...</em></p>
+</div>
+
+
+<!-- Skills Card -->
+    <div class="info-card" id="skills">
+        <h2>Skills</h2>
+
+        <ul>
+            <li>HTML – Beginner</li>
+            <li>CSS – Beginner</li>
+            <li>JavaScript – Learning</li>
+            <li>C Programming</li>
+            <li>Python – Basic</li>
+            <li>Electronics & Embedded Systems</li>
+        </ul>
+    </div>
+</section>
+    <!-- Contact Section -->
+<section id="contact" class="section">
+    <h2><i class="fa-solid fa-address-card"></i> Contact Me</h2>
+
+    <div class="contact-info">
+        <p><i class="fa-solid fa-envelope"></i> your-email@example.com</p>
+        <p><i class="fa-brands fa-github"></i> github.com/your-username</p>
+        <p><i class="fa-brands fa-linkedin"></i> LinkedIn Profile</p>
+    </div>
+</section>
+
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 Syed Mohd Ahmed</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
